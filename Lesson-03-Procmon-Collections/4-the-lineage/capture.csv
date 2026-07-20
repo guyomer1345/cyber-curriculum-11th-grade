@@ -1,0 +1,36 @@
+﻿Time of Day,Process Name,PID,Parent PID,User,Integrity,Command Line,Image Path,Company
+,svchost.exe,496,644,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\System32\svchost.exe -k LocalServiceNetworkRestricted -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,Explorer.EXE,3344,3288,DESKTOP-6PCIALL\test,Medium,C:\WINDOWS\Explorer.EXE,C:\WINDOWS\Explorer.EXE,Microsoft Corporation
+,SearchIndexer.exe,4456,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\SearchIndexer.exe /Embedding,C:\WINDOWS\system32\SearchIndexer.exe,Microsoft Corporation
+,backgroundTaskHost.exe,7700,764,DESKTOP-6PCIALL\test,Low,"""C:\WINDOWS\system32\backgroundTaskHost.exe"" -ServerName:App.AppXemn3t55segp7q92mwd35v2a5rk5mvwyz.mca",C:\WINDOWS\system32\backgroundTaskHost.exe,Microsoft Corporation
+,taskhostw.exe,2304,8,DESKTOP-6PCIALL\test,Medium,taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E},C:\WINDOWS\system32\taskhostw.exe,Microsoft Corporation
+,System,4,0,NT AUTHORITY\SYSTEM,System,,System,
+,vmtoolsd.exe,4852,3344,DESKTOP-6PCIALL\test,Medium,"""C:\Program Files\VMware\VMware Tools\vmtoolsd.exe"" -n vmusr",C:\Program Files\VMware\VMware Tools\vmtoolsd.exe,"VMware, Inc."
+,svchost.exe,5788,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\System32\svchost.exe -k wsappx -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,svchost.exe,8,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\svchost.exe -k netsvcs -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,vmtoolsd.exe,2288,644,NT AUTHORITY\SYSTEM,System,"""C:\Program Files\VMware\VMware Tools\vmtoolsd.exe""",C:\Program Files\VMware\VMware Tools\vmtoolsd.exe,"VMware, Inc."
+,svchost.exe,1544,644,NT AUTHORITY\NETWORK SERVICE,System,C:\WINDOWS\System32\svchost.exe -k NetworkService -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,wmiprvse.exe,2840,764,NT AUTHORITY\NETWORK SERVICE,System,C:\WINDOWS\system32\wbem\wmiprvse.exe,C:\WINDOWS\system32\wbem\wmiprvse.exe,Microsoft Corporation
+,dwm.exe,988,600,Window Manager\DWM-1,System,"""dwm.exe""",C:\WINDOWS\system32\dwm.exe,Microsoft Corporation
+,regedit.exe,6364,3344,DESKTOP-6PCIALL\test,High,"""C:\WINDOWS\regedit.exe"" ",C:\WINDOWS\regedit.exe,Microsoft Corporation
+,svchost.exe,3056,644,DESKTOP-6PCIALL\test,Medium,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,5836,764,DESKTOP-6PCIALL\test,Low,"""C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe"" -ServerName:App.AppXagta193n5rpf7mheremt3yyfa1g555vc.mca",C:\Windows\SystemApps\InputApp_cw5n1h2txyewy\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe,Microsoft Corporation
+,svchost.exe,1760,644,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\System32\svchost.exe -k LocalServiceNetworkRestricted -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,AUDIODG.EXE,4076,1760,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\system32\AUDIODG.EXE 0x4bc,C:\WINDOWS\system32\AUDIODG.EXE,Microsoft Corporation
+,usocoreworker.exe,6892,764,NT AUTHORITY\SYSTEM,System,C:\Windows\System32\usocoreworker.exe -Embedding,C:\Windows\System32\usocoreworker.exe,Microsoft Corporation
+,svchost.exe,4612,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\System32\svchost.exe -k WerSvcGroup,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,services.exe,644,504,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\services.exe,C:\WINDOWS\system32\services.exe,Microsoft Corporation
+,svchost.exe,524,644,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\system32\svchost.exe -k LocalServiceNoNetwork -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,lsass.exe,660,504,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\lsass.exe,C:\WINDOWS\system32\lsass.exe,Microsoft Corporation
+,RuntimeBroker.exe,4424,764,DESKTOP-6PCIALL\test,Medium,C:\Windows\System32\RuntimeBroker.exe -Embedding,C:\Windows\System32\RuntimeBroker.exe,Microsoft Corporation
+,GameBar.exe,4972,764,DESKTOP-6PCIALL\test,Low,"""C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_5.320.6242.0_x64__8wekyb3d8bbwe\GameBar.exe"" -ServerName:App.AppXbdkk0yrkwpcgeaem8zk81k8py1eaahny.mca",C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_5.320.6242.0_x64__8wekyb3d8bbwe\GameBar.exe,Microsoft Corporation
+,csrss.exe,520,496,NT AUTHORITY\SYSTEM,System,"%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16",C:\WINDOWS\system32\csrss.exe,Microsoft Corporation
+,wininit.exe,504,412,NT AUTHORITY\SYSTEM,System,wininit.exe,C:\WINDOWS\system32\wininit.exe,Microsoft Corporation
+,winlogon.exe,600,496,NT AUTHORITY\SYSTEM,System,winlogon.exe,C:\WINDOWS\system32\winlogon.exe,Microsoft Corporation
+,sihost.exe,2928,8,DESKTOP-6PCIALL\test,Medium,sihost.exe,C:\WINDOWS\system32\sihost.exe,Microsoft Corporation
+,svchost.exe,888,644,NT AUTHORITY\NETWORK SERVICE,System,C:\WINDOWS\system32\svchost.exe -k RPCSS -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,backgroundTaskHost.exe,8132,764,DESKTOP-6PCIALL\test,Low,"""C:\WINDOWS\system32\backgroundTaskHost.exe"" -ServerName:Microsoft.MicrosoftOfficeHub.AppX54h2e8jwdm50fj5ha8987vz1etpx7czd.mca",C:\WINDOWS\system32\backgroundTaskHost.exe,Microsoft Corporation
+,csrss.exe,424,412,NT AUTHORITY\SYSTEM,System,"%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16",C:\WINDOWS\system32\csrss.exe,Microsoft Corporation
+,RuntimeBroker.exe,7328,764,DESKTOP-6PCIALL\test,Medium,C:\Windows\System32\RuntimeBroker.exe -Embedding,C:\Windows\System32\RuntimeBroker.exe,Microsoft Corporation
+,svchost.exe,1632,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\svchost.exe -k appmodel -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,LocalBridge.exe,2660,7328,DESKTOP-6PCIALL\test,Medium,"""C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_18.2005.1191.0_x64__8wekyb3d8bbwe\LocalBridge.exe"" /InvokerPRAID: Microsoft.MicrosoftOfficeHub notifications",C:\Program Files\WindowsApps\Microsoft.MicrosoftOfficeHub_18.2005.1191.0_x64__8wekyb3d8bbwe\LocalBridge.exe,

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 2</title>
+<style>
+  :root { --ink:#1b2330; --muted:#5a6577; --cold:#2f4a6b; --line:#e2e6ec; --codebg:#eef1f6; --quote:#f4f7fb; }
+  body { margin:0; background:#fbfcfe; color:var(--ink); font-family:"Segoe UI","Assistant",Arial,sans-serif; line-height:1.85; font-size:18px; }
+  main { max-width:760px; margin:0 auto; padding:40px 28px 64px; }
+  h1 { color:var(--cold); font-size:1.7em; border-bottom:2px solid var(--line); padding-bottom:14px; margin-bottom:8px; }
+  h2 { color:var(--cold); font-size:1.25em; margin-top:36px; }
+  p { margin:14px 0; }
+  strong { color:var(--ink); }
+  ul { padding-inline-start:22px; }
+  li { margin:8px 0; }
+  code { direction:ltr; unicode-bidi:isolate; background:var(--codebg); padding:1px 6px; border-radius:5px; font-family:"Consolas","SFMono-Regular",monospace; font-size:0.88em; color:#243; }
+  bdi { unicode-bidi:isolate; }
+  blockquote { margin:22px 0; padding:12px 18px; background:var(--quote); border-inline-start:4px solid var(--cold); border-radius:6px; color:var(--muted); }
+  blockquote p { margin:4px 0; }
+  pre { direction:ltr; text-align:left; unicode-bidi:isolate; background:var(--codebg); padding:14px 16px; border-radius:6px; overflow-x:auto; font-family:"Consolas","SFMono-Regular",monospace; font-size:0.82em; line-height:1.6; color:#243; }
+  pre code { background:none; padding:0; font-size:1em; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 2</h1>
+
+<p> בצילום מצב אמיתי יש עשרות תהליכים,
+ואותו <strong>שם</strong> חוזר שוב ושוב – עשרה <code>svchost.exe</code> נפרדים, כל אחד שירות
+אחר.</p>
+
+<p>עכשיו נשאלת שאלה חדשה: כמה <code>svchost.exe</code> יש? את זה אי אפשר לשלוף בקפיצה אחת –
+המודל ממופתח לפי <code>PID</code>, לא לפי שם, ואותו שם חוזר על פני הרבה תהליכים. הדרך היחידה
+לספור היא לעבור על כל התהליכים ולתחזק ספירה לכל שם.</p>
+
+<p>הכלי לכך הוא <code>dict</code> אך הפעם ממופתח לפי <strong>שם ← מספר</strong>. כל תהליך
+שאתם עוברים עליו מגדיל את המונה של השם שלו באחד.</p>
+
+<h2>המשימה</h2>
+
+<p>בקובץ <code>census.py</code>, עברו על כל התהליכים ובנו טבלת ספירה לפי שם</p>
+
+
+<p>מתוך הטבלה הזו הפיקו שני דברים: כמה עותקים יש ל-<code>svchost.exe</code>, ומהו השם הנפוץ
+ביותר.  .</p>
+
+<h2>מה להחזיר</h2>
+
+<p>זוג – קודם המספר, אחריו השם:</p>
+
+<pre><code>return (how_many_svchost, most_common_name)</code></pre>
+
+<p>אם היו עשרה <code>svchost.exe</code> ואף שם לא הופיע יותר, זה בדיוק
+<code>(10, "svchost.exe")</code>.</p>
+
+
+</main>
+</body>
+</html>

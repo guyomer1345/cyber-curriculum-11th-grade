@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 1 </title>
+<style>
+  :root {
+    --ink: #1b2330;
+    --muted: #5a6577;
+    --cold: #2f4a6b;
+    --line: #e2e6ec;
+    --codebg: #eef1f6;
+    --quote: #f4f7fb;
+  }
+  body {
+    margin: 0;
+    background: #fbfcfe;
+    color: var(--ink);
+    font-family: "Segoe UI", "Assistant", Arial, sans-serif;
+    line-height: 1.85;
+    font-size: 18px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 28px 64px;
+  }
+  h1 {
+    color: var(--cold);
+    font-size: 1.7em;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 14px;
+    margin-bottom: 8px;
+  }
+  h2 {
+    color: var(--cold);
+    font-size: 1.25em;
+    margin-top: 36px;
+  }
+  p { margin: 14px 0; }
+  strong { color: var(--ink); }
+  ul { padding-inline-start: 22px; }
+  li { margin: 8px 0; }
+  /* The fix: every code term is isolated as its own left-to-right run,
+     so it never reorders the Hebrew sentence around it. */
+  code {
+    direction: ltr;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.88em;
+    color: #243;
+  }
+  blockquote {
+    margin: 22px 0;
+    padding: 12px 18px;
+    background: var(--quote);
+    border-inline-start: 4px solid var(--cold);
+    border-radius: 6px;
+    color: var(--muted);
+  }
+  blockquote p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 1</h1>
+
+
+<p>הלילה יורד, ואתה עומד על ראש החומה – קיר קרח עצום שמפריד בין הממלכה לבין
+הארצות האפלות שמעבר לה. אתה אח מושבע ב<strong>משמר הלילה</strong>. אין בכוחך
+לעצור איש; כל מה שיש לך הוא הפעמון. כשדמות מתקרבת אל השער, אתה מחליט כמה
+פעמים לצלצל:</p>
+
+<ul>
+  <li><code>PASS</code> – צלצול אחד. הכול כשורה, תן לו לעבור.</li>
+  <li><code>ALERT</code> – שני צלצולים. פראים מתקרבים, היזהר.</li>
+  <li><code>CRITICAL</code> – שלושה צלצולים. ההלכים הלבנים. הסכנה הגדולה מכול.</li>
+</ul>
+
+<p>כל הלילה נעות אל השערים דמויות מתוך החשכה, ואתה בודק כל אחת מהן.</p>
+
+
+<h2>המשימה</h2>
+
+<p>הלילה אתה לומד את הסימן הראשון. יש לאורך החומה שער ישן ומקולל של מצודה
+נטושה, שער מספר 23, שאיש כבר אינו אמור להתקרב אליו. כל דמות שמכוונת אל השער
+הזה צריכה להקפיץ אותך.</p>
+
+<p>בקובץ <code>the-nightfort.py</code>, בתוך הפונקציה <code>inspect</code>, גרום
+לכל מי שמכוון אל השער המקולל לקבל <code>"ALERT"</code>, ולכל היתר להישאר
+<code>"PASS"</code>. אתה משנה רק את הערך של <code>verdict</code>; את שורת
+ההחזרה בתחתית השאר כמו שהיא.</p>
+
+<p>הקבוע <code>FORBIDDEN_GATE</code> כבר מחכה לך בקובץ, ומספרו הוא מספר השער
+המקולל.</p>
+
+
+</main>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 5 </title>
+<style>
+  :root {
+    --ink: #1b2330;
+    --muted: #5a6577;
+    --cold: #2f4a6b;
+    --line: #e2e6ec;
+    --codebg: #eef1f6;
+    --quote: #f4f7fb;
+  }
+  body {
+    margin: 0;
+    background: #fbfcfe;
+    color: var(--ink);
+    font-family: "Segoe UI", "Assistant", Arial, sans-serif;
+    line-height: 1.85;
+    font-size: 18px;
+  }
+  main { max-width: 780px; margin: 0 auto; padding: 40px 28px 64px; }
+  h1 { color: var(--cold); font-size: 1.7em; border-bottom: 2px solid var(--line); padding-bottom: 14px; margin-bottom: 8px; }
+  h2 { color: var(--cold); font-size: 1.25em; margin-top: 34px; }
+  p { margin: 14px 0; }
+  strong { color: var(--ink); }
+  ol { padding-inline-start: 24px; }
+  li { margin: 8px 0; }
+  code {
+    direction: ltr;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.88em;
+    color: #243;
+  }
+  pre {
+    direction: ltr;
+    text-align: left;
+    background: var(--codebg);
+    padding: 12px 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 0.9em;
+  }
+  pre code { background: none; padding: 0; }
+  blockquote {
+    margin: 22px 0; padding: 12px 18px; background: var(--quote);
+    border-inline-start: 4px solid var(--cold); border-radius: 6px; color: var(--muted);
+  }
+  blockquote p { margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 0.95em; }
+  th, td { border: 1px solid var(--line); padding: 7px 12px; text-align: right; }
+  th { background: var(--quote); color: var(--cold); }
+  td.pts { text-align: center; font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 5 </h1>
+
+<p>כאן אין סיפור ואין נרטיב. אתה בונה את החלק של ה־<bdi>IDS</bdi> שבודק בקשות
+<bdi>HTTP</bdi> אמיתיות. במקום דמות עם שדות מוכנים, אתה מקבל <strong>שורת בקשה
+גולמית אחת כטקסט</strong> - בדיוק כמו שהיא נראית ברשת:</p>
+
+<pre><code>GET /admin HTTP/1.1</code></pre>
+
+<p>כל בקשה בנויה משלושה חלקים, תמיד באותו סדר: המתודה (<code>method</code>),
+הנתיב (<code>path</code>), וגרסת ה־<bdi>HTTP</bdi> (<code>version</code>).</p>
+
+<h2>המשימה</h2>
+
+<p>בקובץ <code>http-ids.py</code>, בתוך <code>inspect</code>, לכל בקשה:</p>
+<ol>
+  <li><strong>פרק</strong> את השורה לשלושת החלקים.</li>
+  <li><strong>צבור ניקוד</strong> לפי ספר החוקים שלמטה - כל חוק שהבקשה מפֵרה מוסיף נקודות.</li>
+  <li>לפי הניקוד הכולל, <strong>החזר את רמת ההתראה</strong>: <code>"CLEAN"</code>, <code>"ALERT"</code>, או <code>"CRITICAL"</code>.</li>
+</ol>
+
+<h2>ספר החוקים</h2>
+
+<p>רמת ההתראה נקבעת לפי סך הניקוד:</p>
+
+<table>
+  <tr><th>סך הניקוד</th><th>רמה</th></tr>
+  <tr><td>0–2</td><td><code>CLEAN</code></td></tr>
+  <tr><td>3–5</td><td><code>ALERT</code></td></tr>
+  <tr><td>6 ומעלה</td><td><code>CRITICAL</code></td></tr>
+</table>
+
+<p>וכמה נקודות מוסיף כל חוק:</p>
+
+<table>
+  <tr><th>חוק</th><th>מתי הוא מתקיים</th><th>נקודות</th></tr>
+  <tr><td>נתיב רגיש</td><td><code>path</code> נמצא ב־<code>SENSITIVE_PATHS</code> (<code>/admin</code>, <code>/config</code>)</td><td class="pts">4</td></tr>
+  <tr><td>מעבר תיקיות</td><td><code>path</code> מכיל <code>..</code></td><td class="pts">6</td></tr>
+  <tr><td>מתודה חריגה</td><td><code>method</code> אינו <code>GET</code> ואינו <code>POST</code></td><td class="pts">3</td></tr>
+  <tr><td>גרסה לא תקינה</td><td><code>version</code> אינו ב־<code>ALLOWED_VERSIONS</code> (<code>HTTP/1.0</code>, <code>HTTP/1.1</code>)</td><td class="pts">3</td></tr>
+  <tr><td>דף התחברות</td><td><code>path</code> שווה בדיוק ל־<code>/login</code></td><td class="pts">1</td></tr>
+</table>
+
+</main>
+</body>
+</html>

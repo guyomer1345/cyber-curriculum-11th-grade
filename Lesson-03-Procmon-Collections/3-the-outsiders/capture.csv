@@ -1,0 +1,35 @@
+﻿Time of Day,Process Name,PID,Parent PID,User,Integrity,Command Line,Image Path,Company
+,Explorer.EXE,1364,1296,DESKTOP-8QK2M4P\test,Medium,C:\Windows\Explorer.EXE,C:\Windows\Explorer.EXE,Microsoft Corporation
+,SearchIndexer.exe,2116,484,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\SearchIndexer.exe /Embedding,C:\Windows\system32\SearchIndexer.exe,Microsoft Corporation
+,svchost.exe,624,484,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\svchost.exe -k DcomLaunch,C:\Windows\system32\svchost.exe,Microsoft Corporation
+,csrss.exe,332,316,NT AUTHORITY\SYSTEM,System,"%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16",C:\Windows\system32\csrss.exe,Microsoft Corporation
+,wmiprvse.exe,2312,624,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\wbem\wmiprvse.exe -Embedding,C:\Windows\system32\wbem\wmiprvse.exe,Microsoft Corporation
+,DllHost.exe,2912,624,DESKTOP-8QK2M4P\test,Medium,C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,svchost.exe,756,484,NT AUTHORITY\LOCAL SERVICE,System,C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted,C:\Windows\System32\svchost.exe,Microsoft Corporation
+,wmiprvse.exe,1672,624,NT AUTHORITY\NETWORK SERVICE,System,C:\Windows\system32\wbem\wmiprvse.exe,C:\Windows\system32\wbem\wmiprvse.exe,Microsoft Corporation
+,csrss.exe,392,376,NT AUTHORITY\SYSTEM,System,"%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,12288,512 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=winsrv:ConServerDllInitialization,2 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16",C:\Windows\system32\csrss.exe,Microsoft Corporation
+,NOTEPAD.EXE,604,1364,DESKTOP-8QK2M4P\test,Medium,"""C:\Windows\system32\NOTEPAD.EXE"" C:\Temp\notes.txt",C:\Windows\system32\NOTEPAD.EXE,Microsoft Corporation
+,vmtoolsd.exe,1772,1364,DESKTOP-8QK2M4P\test,Medium,"""C:\Program Files\VMware\VMware Tools\vmtoolsd.exe"" -n vmusr",C:\Program Files\VMware\VMware Tools\vmtoolsd.exe,"VMware, Inc."
+,svchost.exe,880,484,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\svchost.exe -k netsvcs,C:\Windows\system32\svchost.exe,Microsoft Corporation
+,DllHost.exe,2440,624,DESKTOP-8QK2M4P\test,Medium,C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,vmtoolsd.exe,1944,484,NT AUTHORITY\SYSTEM,System,"""C:\Program Files\VMware\VMware Tools\vmtoolsd.exe""",C:\Program Files\VMware\VMware Tools\vmtoolsd.exe,"VMware, Inc."
+,svchost.exe,836,484,NT AUTHORITY\SYSTEM,System,C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted,C:\Windows\System32\svchost.exe,Microsoft Corporation
+,svchost.exe,3060,484,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\svchost.exe -k SDRSVC,C:\Windows\system32\svchost.exe,Microsoft Corporation
+,DllHost.exe,808,624,DESKTOP-8QK2M4P\test,Medium,C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,taskeng.exe,1748,880,NT AUTHORITY\SYSTEM,System,taskeng.exe {EA7515CE-D45E-4572-8004-BFED35DB112F},C:\Windows\system32\taskeng.exe,Microsoft Corporation
+,GoogleUpdate.exe,396,1748,NT AUTHORITY\SYSTEM,System,"""C:\Program Files\Google\Update\GoogleUpdate.exe"" /ua /installsource scheduler",C:\Program Files\Google\Update\GoogleUpdate.exe,Google LLC
+,GoogleUpdate.exe,3868,1748,NT AUTHORITY\SYSTEM,System,"""C:\Program Files\Google\Update\GoogleUpdate.exe"" /c",C:\Program Files\Google\Update\GoogleUpdate.exe,Google LLC
+,GoogleUpdate.exe,4000,3868,NT AUTHORITY\SYSTEM,System,"""C:\Program Files\Google\Update\GoogleUpdate.exe"" /cr",C:\Program Files\Google\Update\GoogleUpdate.exe,Google LLC
+,GoogleCrashHandler.exe,3164,3868,NT AUTHORITY\SYSTEM,System,"""C:\Program Files\Google\Update\1.3.35.452\GoogleCrashHandler.exe""",C:\Program Files\Google\Update\1.3.35.452\GoogleCrashHandler.exe,Google LLC
+,lsass.exe,500,384,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\lsass.exe,C:\Windows\system32\lsass.exe,Microsoft Corporation
+,DllHost.exe,1464,624,DESKTOP-8QK2M4P\test,Medium,C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,DllHost.exe,2456,624,DESKTOP-8QK2M4P\test,Medium,C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,DllHost.exe,3672,624,DESKTOP-8QK2M4P\test,Medium,C:\Windows\system32\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,conhost.exe,3080,392,DESKTOP-8QK2M4P\test,Medium,\??\C:\Windows\system32\conhost.exe,C:\Windows\system32\conhost.exe,Microsoft Corporation
+,cmd.exe,2248,1364,DESKTOP-8QK2M4P\test,Medium,"""C:\Windows\System32\cmd.exe"" ",C:\Windows\System32\cmd.exe,Microsoft Corporation
+,consent.exe,764,880,NT AUTHORITY\SYSTEM,System,consent.exe 880 240 0016C3E0,C:\Windows\system32\consent.exe,Microsoft Corporation
+,DllHost.exe,2340,624,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\DllHost.exe /Processid:{E10F6C3A-F1AE-4ADC-AA9D-2FE65525666E},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,DllHost.exe,4028,624,NT AUTHORITY\SYSTEM,System,C:\Windows\system32\DllHost.exe /Processid:{E10F6C3A-F1AE-4ADC-AA9D-2FE65525666E},C:\Windows\system32\DllHost.exe,Microsoft Corporation
+,conhost.exe,2292,392,DESKTOP-8QK2M4P\test,High,\??\C:\Windows\system32\conhost.exe,C:\Windows\system32\conhost.exe,Microsoft Corporation
+,cmd.exe,1560,1364,DESKTOP-8QK2M4P\test,High,"""C:\Windows\system32\cmd.exe"" ",C:\Windows\system32\cmd.exe,Microsoft Corporation
+,svchost.exe,1392,484,NT AUTHORITY\LOCAL SERVICE,System,C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork,C:\Windows\system32\svchost.exe,Microsoft Corporation

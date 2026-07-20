@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 1</title>
+<style>
+
+  :root {
+    --ink: #1b2330;
+    --muted: #5a6577;
+    --cold: #2f4a6b;
+    --line: #e2e6ec;
+    --codebg: #eef1f6;
+    --quote: #f4f7fb;
+  }
+  body {
+    margin: 0;
+    background: #fbfcfe;
+    color: var(--ink);
+    font-family: "Segoe UI", "Assistant", Arial, sans-serif;
+    line-height: 1.85;
+    font-size: 18px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 28px 64px;
+  }
+  h1 {
+    color: var(--cold);
+    font-size: 1.7em;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 14px;
+    margin-bottom: 8px;
+  }
+  h2 {
+    color: var(--cold);
+    font-size: 1.25em;
+    margin-top: 36px;
+  }
+  p { margin: 14px 0; }
+  strong { color: var(--ink); }
+  ul { padding-inline-start: 22px; }
+  li { margin: 8px 0; }
+  /* The fix: every code term is isolated as its own left-to-right run,
+     so it never reorders the Hebrew sentence around it. */
+  code {
+    direction: ltr;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.88em;
+    color: #243;
+  }
+  blockquote {
+    margin: 22px 0;
+    padding: 12px 18px;
+    background: var(--quote);
+    border-inline-start: 4px solid var(--cold);
+    border-radius: 6px;
+    color: var(--muted);
+  }
+  blockquote p { margin: 4px 0; }
+  pre {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 14px 16px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.82em;
+    line-height: 1.6;
+    color: #243;
+  }
+  pre code { background: none; padding: 0; font-size: 1em; }
+
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 1</h1>
+
+<p>אתה יושב מול המסכים. מולך רצות תוכנות בתוך <strong>המטריקס</strong> – רובן בדיוק
+מה שהן טוענות שהן. אבל אחת מהן היא <strong>וירוס</strong>: תוכנה עוינת שלבשה את פניה
+של תוכנה רגילה.</p>
+
+<p>הדבר היחיד שלא ניתן לזייף הוא <strong>טביעת האצבע</strong> – מחרוזת קצרה שנגזרת
+מהתוכן עצמו של התוכנה. אותה תוכנה בדיוק תיתן תמיד את אותה טביעת אצבע, ותוכנה אחרת
+תיתן טביעת אצבע אחרת לגמרי.</p>
+
+<p>יש לך טביעת אצבע אחת של וירוס מוכר.</p>
+
+<h2>המשימה</h2>
+
+<p>בקובץ <code>the-construct.py</code>, בתוך הפונקציה <code>scan</code>, עבור על
+<strong>כל</strong> התוכנות שנטענו למערכת. לכל תוכנה חשב את טביעת האצבע שלה,
+והשווה אותה לוירוס שאתה מכיר:</p>
+
+<ul>
+  <li><code>"INFECTED"</code> – טביעת האצבע מתאימה לוירוס המוכר.</li>
+  <li><code>"CLEAN"</code> – כל השאר.</li>
+</ul>
+
+<p>מה שיש לך ביד:</p>
+
+<ul>
+  <li><code>hash_file(program)</code> – טביעת האצבע של התוכנה.</li>
+  <li><code>program.name</code> – איך התוכנה קוראת לעצמה.</li>
+  <li><code>VIRUS_SIGNATURE</code> – טביעת האצבע של הוירוס המוכר.</li>
+</ul>
+
+<h2>מה להחזיר</h2>
+
+<p>החזר <strong>רשימה אחת</strong>, ובה פסק דין אחד לכל תוכנה, לפי הסדר שבו הגיעו.
+אם היו ארבע תוכנות והשלישית היא הוירוס, הרשימה שתחזיר היא בדיוק:</p>
+
+<pre><code>["CLEAN", "CLEAN", "INFECTED", "CLEAN"]</code></pre>
+
+
+
+</main>
+</body>
+</html>

@@ -1,0 +1,75 @@
+﻿Time of Day,Process Name,PID,Parent PID,User,Integrity,Command Line,Image Path,Company
+,Explorer.EXE,3344,3288,DESKTOP-6PCIALL\test,Medium,C:\WINDOWS\Explorer.EXE,C:\WINDOWS\Explorer.EXE,Microsoft Corporation
+,svchost.exe,8,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\svchost.exe -k netsvcs -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,svchost.exe,3056,644,DESKTOP-6PCIALL\test,Medium,C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,SearchIndexer.exe,4456,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\SearchIndexer.exe /Embedding,C:\WINDOWS\system32\SearchIndexer.exe,Microsoft Corporation
+,usocoreworker.exe,6892,764,NT AUTHORITY\SYSTEM,System,C:\Windows\System32\usocoreworker.exe -Embedding,C:\Windows\System32\usocoreworker.exe,Microsoft Corporation
+,vminstall.exe,6564,3344,DESKTOP-6PCIALL\test,Medium,"""C:\Users\test\Desktop\vminstall.exe"" ",C:\Users\test\Desktop\vminstall.exe,VirtualKD-Redux
+,consent.exe,2488,8,NT AUTHORITY\SYSTEM,System,consent.exe 8 336 0000026FE11A94A0,C:\WINDOWS\system32\consent.exe,Microsoft Corporation
+,vminstall.exe,4736,3344,DESKTOP-6PCIALL\test,High,"""C:\Users\test\Desktop\vminstall.exe"" ",C:\Users\test\Desktop\vminstall.exe,VirtualKD-Redux
+,svchost.exe,1084,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\System32\svchost.exe -k LocalSystemNetworkRestricted -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,wmiprvse.exe,2840,764,NT AUTHORITY\NETWORK SERVICE,System,C:\WINDOWS\system32\wbem\wmiprvse.exe,C:\WINDOWS\system32\wbem\wmiprvse.exe,Microsoft Corporation
+,services.exe,644,504,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\services.exe,C:\WINDOWS\system32\services.exe,Microsoft Corporation
+,RuntimeBroker.exe,6140,764,DESKTOP-6PCIALL\test,Medium,C:\Windows\System32\RuntimeBroker.exe -Embedding,C:\Windows\System32\RuntimeBroker.exe,Microsoft Corporation
+,cmd.exe,7460,3344,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\cmd.exe"" ",C:\WINDOWS\system32\cmd.exe,Microsoft Corporation
+,python.exe,7276,7460,DESKTOP-6PCIALL\test,Medium,python,C:\Program Files\Python38\python.exe,Python Software Foundation
+,svchost.exe,1500,644,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\System32\svchost.exe -k LocalServiceNetworkRestricted -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,TiWorker.exe,7280,764,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.18362.957_none_5f2e9e6258ea82f2\TiWorker.exe -Embedding,C:\WINDOWS\winsxs\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.18362.957_none_5f2e9e6258ea82f2\TiWorker.exe,Microsoft Corporation
+,ipython.exe,6460,7460,DESKTOP-6PCIALL\test,Medium,ipython,C:\Program Files\Python38\Scripts\ipython.exe,
+,python.exe,364,6460,DESKTOP-6PCIALL\test,Medium,"""c:\program files\python38\python.exe""  ""C:\Program Files\Python38\Scripts\ipython.exe"" ",c:\program files\python38\python.exe,Python Software Foundation
+,MsMpEng.exe,2316,644,NT AUTHORITY\SYSTEM,System,"""C:\ProgramData\Microsoft\Windows Defender\platform\4.18.2006.10-0\MsMpEng.exe""",C:\ProgramData\Microsoft\Windows Defender\platform\4.18.2006.10-0\MsMpEng.exe,Microsoft Corporation
+,PowerShell.exe,7924,3344,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\WindowsPowerShell\v1.0\PowerShell.exe"" ",C:\WINDOWS\system32\WindowsPowerShell\v1.0\PowerShell.exe,Microsoft Corporation
+,StartMenuExperienceHost.exe,3440,764,DESKTOP-6PCIALL\test,Low,"""C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe"" -ServerName:App.AppXywbrabmsek0gm3tkwpr5kwzbs55tkqay.mca",C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe,
+,Conhost.exe,3176,7924,DESKTOP-6PCIALL\test,Medium,\??\C:\WINDOWS\system32\conhost.exe 0xffffffff -ForceV1,C:\WINDOWS\System32\Conhost.exe,Microsoft Corporation
+,svchost.exe,1544,644,NT AUTHORITY\NETWORK SERVICE,System,C:\WINDOWS\System32\svchost.exe -k NetworkService -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,wmiprvse.exe,7124,764,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\wbem\wmiprvse.exe,C:\WINDOWS\system32\wbem\wmiprvse.exe,Microsoft Corporation
+,svchost.exe,1760,644,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\System32\svchost.exe -k LocalServiceNetworkRestricted -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,System,4,0,NT AUTHORITY\SYSTEM,System,,System,
+,TrustedInstaller.exe,7284,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\servicing\TrustedInstaller.exe,C:\WINDOWS\servicing\TrustedInstaller.exe,Microsoft Corporation
+,notepad.exe,6568,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,8156,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,svchost.exe,1036,644,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\system32\svchost.exe -k LocalService -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,notepad.exe,5848,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,5508,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,wuauclt.exe,8160,8,NT AUTHORITY\SYSTEM,System,"""C:\WINDOWS\system32\wuauclt.exe"" /UpdateDeploymentProvider wuaueng.dll /RunHandlerComServer",C:\WINDOWS\system32\wuauclt.exe,Microsoft Corporation
+,notepad.exe,7400,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,1376,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,2924,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,5496,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,6228,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,dwm.exe,988,600,Window Manager\DWM-1,System,"""dwm.exe""",C:\WINDOWS\system32\dwm.exe,Microsoft Corporation
+,notepad.exe,8184,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,7308,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,8164,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,2936,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,1140,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,8148,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,4312,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,7668,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,3916,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,6784,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,1732,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,1644,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,6636,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,svchost.exe,6472,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\System32\svchost.exe -k netsvcs -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,notepad.exe,1484,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,3416,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,1508,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,4940,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,6816,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,3452,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,3660,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,notepad.exe,3552,7924,DESKTOP-6PCIALL\test,Medium,"""C:\WINDOWS\system32\notepad.exe"" ",C:\WINDOWS\system32\notepad.exe,Microsoft Corporation
+,GameBarFTServer.exe,5756,764,DESKTOP-6PCIALL\test,Medium,"""C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_5.320.6242.0_x64__8wekyb3d8bbwe\GameBarFTServer.exe"" -Embedding",C:\Program Files\WindowsApps\Microsoft.XboxGamingOverlay_5.320.6242.0_x64__8wekyb3d8bbwe\GameBarFTServer.exe,Microsoft Corporation
+,taskhostw.exe,2304,8,DESKTOP-6PCIALL\test,Medium,taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E},C:\WINDOWS\system32\taskhostw.exe,Microsoft Corporation
+,sihost.exe,2928,8,DESKTOP-6PCIALL\test,Medium,sihost.exe,C:\WINDOWS\system32\sihost.exe,Microsoft Corporation
+,svchost.exe,1860,644,NT AUTHORITY\LOCAL SERVICE,System,C:\WINDOWS\System32\svchost.exe -k LocalServiceNetworkRestricted -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,ShellExperienceHost.exe,4664,764,DESKTOP-6PCIALL\test,Low,"""C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe"" -ServerName:App.AppXtk181tbxbce2qsex02s8tw7hfxa9xb3t.mca",C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe,Microsoft Corporation
+,svchost.exe,6668,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\System32\svchost.exe -k wsappx -p,C:\WINDOWS\System32\svchost.exe,Microsoft Corporation
+,RuntimeBroker.exe,6776,764,DESKTOP-6PCIALL\test,Medium,C:\Windows\System32\RuntimeBroker.exe -Embedding,C:\Windows\System32\RuntimeBroker.exe,Microsoft Corporation
+,backgroundTaskHost.exe,360,764,DESKTOP-6PCIALL\test,Low,"""C:\WINDOWS\system32\backgroundTaskHost.exe"" -ServerName:CortanaUI.AppXy7vb4pc2dr3kc93kfc509b1d0arkfb2x.mca",C:\WINDOWS\system32\backgroundTaskHost.exe,Microsoft Corporation
+,backgroundTaskHost.exe,3972,764,DESKTOP-6PCIALL\test,Low,"""C:\WINDOWS\system32\backgroundTaskHost.exe"" -ServerName:App.AppXemn3t55segp7q92mwd35v2a5rk5mvwyz.mca",C:\WINDOWS\system32\backgroundTaskHost.exe,Microsoft Corporation
+,backgroundTaskHost.exe,7844,764,DESKTOP-6PCIALL\test,Low,"""C:\WINDOWS\system32\backgroundTaskHost.exe"" -ServerName:Microsoft.MicrosoftOfficeHub.AppX54h2e8jwdm50fj5ha8987vz1etpx7czd.mca",C:\WINDOWS\system32\backgroundTaskHost.exe,Microsoft Corporation
+,svchost.exe,1632,644,NT AUTHORITY\SYSTEM,System,C:\WINDOWS\system32\svchost.exe -k appmodel -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,svchost.exe,888,644,NT AUTHORITY\NETWORK SERVICE,System,C:\WINDOWS\system32\svchost.exe -k RPCSS -p,C:\WINDOWS\system32\svchost.exe,Microsoft Corporation
+,OneDrive.exe,4768,3344,DESKTOP-6PCIALL\test,Medium,"""C:\Users\test\AppData\Local\Microsoft\OneDrive\OneDrive.exe"" /background",C:\Users\test\AppData\Local\Microsoft\OneDrive\OneDrive.exe,Microsoft Corporation

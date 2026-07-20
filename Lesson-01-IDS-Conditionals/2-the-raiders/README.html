@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 2 </title>
+<style>
+  :root {
+    --ink: #1b2330;
+    --muted: #5a6577;
+    --cold: #2f4a6b;
+    --line: #e2e6ec;
+    --codebg: #eef1f6;
+    --quote: #f4f7fb;
+  }
+  body {
+    margin: 0;
+    background: #fbfcfe;
+    color: var(--ink);
+    font-family: "Segoe UI", "Assistant", Arial, sans-serif;
+    line-height: 1.85;
+    font-size: 18px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 28px 64px;
+  }
+  h1 {
+    color: var(--cold);
+    font-size: 1.7em;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 14px;
+    margin-bottom: 8px;
+  }
+  h2 {
+    color: var(--cold);
+    font-size: 1.25em;
+    margin-top: 36px;
+  }
+  p { margin: 14px 0; }
+  strong { color: var(--ink); }
+  ul { padding-inline-start: 22px; }
+  li { margin: 8px 0; }
+  /* The fix: every code term is isolated as its own left-to-right run,
+     so it never reorders the Hebrew sentence around it. */
+  code {
+    direction: ltr;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.88em;
+    color: #243;
+  }
+  blockquote {
+    margin: 22px 0;
+    padding: 12px 18px;
+    background: var(--quote);
+    border-inline-start: 4px solid var(--cold);
+    border-radius: 6px;
+    color: var(--muted);
+  }
+  blockquote p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 2</h1>
+
+
+<p>לילה שני על החומה, ואתה כבר מבין שלא כל סכנה שווה. יש דמויות שהן סתם נווד
+אובד, ויש כאלה שבגללן צריך להעיר את כל המצודה. צלצול אחד כבר לא מספיק .</p>
+
+<p>הגיעו אליך פקודות מהמפקד. ראשית, יש <strong>רשימת פושטים מוכרים</strong> –
+פנים מתוך צבא הפראים שכבר ראינו פושטות על החומה; מי שמופיע בה הוא סכנה
+אמיתית. שנית, יש לאורך החומה כמה <strong>שערים שמורים</strong> – המעברים
+האמיתיים אל תוך הממלכה; מי שמכוון אליהם מנסה להיכנס, וזה שווה אזהרה. אבל מה
+עושים כשדמות אחת מתאימה לשני הסימנים בבת אחת?
+
+
+<h2>משימה</h2>
+
+<p>בקובץ <code>the-raiders.py</code>, בתוך <code>inspect</code>, בנה שרשרת תנאים.
+<strong>הסימן הראשון שמתאים קובע את הצלצול:</strong></p>
+
+<ul>
+  <li>נמצא מתוך רשימת הפושטים → <code>verdict = "CRITICAL"</code> (שלושה צלצולים)</li>
+  <li>מי שמכוון אל אחד השערים השמורים → <code>verdict = "ALERT"</code> (שני צלצולים)</li>
+  <li>כל היתר → <code>"PASS"</code></li>
+</ul>
+
+
+<p>הקבועים <code>KNOWN_RAIDERS</code> (רשימת הפושטים) ו־<code>GUARDED_GATES</code>
+(השערים השמורים) כבר מחכים לך בקובץ.</p>
+
+</main>
+</body>
+</html>

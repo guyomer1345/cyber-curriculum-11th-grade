@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 4</title>
+<style>
+  :root { --ink:#1b2330; --muted:#5a6577; --cold:#2f4a6b; --line:#e2e6ec; --codebg:#eef1f6; --quote:#f4f7fb; }
+  body { margin:0; background:#fbfcfe; color:var(--ink); font-family:"Segoe UI","Assistant",Arial,sans-serif; line-height:1.85; font-size:18px; }
+  main { max-width:760px; margin:0 auto; padding:40px 28px 64px; }
+  h1 { color:var(--cold); font-size:1.7em; border-bottom:2px solid var(--line); padding-bottom:14px; margin-bottom:8px; }
+  h2 { color:var(--cold); font-size:1.25em; margin-top:36px; }
+  p { margin:14px 0; }
+  strong { color:var(--ink); }
+  ul { padding-inline-start:22px; }
+  li { margin:8px 0; }
+  code { direction:ltr; unicode-bidi:isolate; background:var(--codebg); padding:1px 6px; border-radius:5px; font-family:"Consolas","SFMono-Regular",monospace; font-size:0.88em; color:#243; }
+  bdi { unicode-bidi:isolate; }
+  blockquote { margin:22px 0; padding:12px 18px; background:var(--quote); border-inline-start:4px solid var(--cold); border-radius:6px; color:var(--muted); }
+  blockquote p { margin:4px 0; }
+  pre { direction:ltr; text-align:left; unicode-bidi:isolate; background:var(--codebg); padding:14px 16px; border-radius:6px; overflow-x:auto; font-family:"Consolas","SFMono-Regular",monospace; font-size:0.82em; line-height:1.6; color:#243; }
+  pre code { background:none; padding:0; font-size:1em; }
+  a.dl { font-family:"Consolas","SFMono-Regular",monospace; color:var(--cold); direction:ltr; unicode-bidi:embed; word-break:break-all; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 4</h1>
+
+<p>לכל תהליך יש הורה – התהליך שהשיק אותו – שמצוין ב-<code>ppid</code>. ההורה עצמו הוא תהליך עם
+הורה משלו. 
+
+
+<h2>המשימה</h2>
+
+<p>בקובץ <code>lineage.py</code>, השלימו את <code>ancestry(start_pid, procs)</code> שמטפסת מהורה
+להורה עד השורש, ומחזירה את רשימת ה<strong>שמות</strong> לפי הסדר. הרעיון: מתחילים
+מ-<code>start_pid</code>, ובכל סיבוב מוסיפים את <code>procs[pid]['name']</code> לשרשרת ואז
+קופצים להורה עם <code>pid = procs[pid]['ppid']</code>. עוצרים כאשר ה-<code>pid</code> כבר אינו
+מפתח במודל – שם השרשרת נגמרת.</p>
+
+
+
+<h2>מה להחזיר</h2>
+
+<p>רשימת שמות, מהתהליך עצמו ועד השורש:</p>
+
+<pre><code>return ['thisproc.exe', 'itsparent.exe', ..., 'root.exe']</code></pre>
+
+<p><strong>תוכלו לראות את זה ב-Procmon.</strong> בתיקייה יש <code>capture.pml</code> פתחו ב-<code>Procmon</code> ולחצו <code>Ctrl+T</code>: תראו את
+<strong>אותו עץ תהליכים</strong> שאתם מטפסים עליו בקוד. 
+
+<p><strong>התקנה לProcmon: </strong>
+  <p> <a class="dl" href="https://learn.microsoft.com/en-us/sysinternals/downloads/procmon" target="_blank" rel="noopener">learn.microsoft.com/sysinternals/downloads/procmon</a></p>
+</p>
+
+
+</main>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>הכספת של הקוסם</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#2b2622; --muted:#6f665c; --paper:#f6f1e9; --card:#fffdf9;
+    --accent:#c26a43; --accent-soft:#e9d6c8; --line:#e4dccf; --rune:#8a5a3c;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:"Heebo",sans-serif; line-height:1.75;
+    padding:48px 20px;
+  }
+  .wrap{max-width:720px; margin:0 auto}
+  .kicker{
+    font-family:"JetBrains Mono",monospace; font-size:.72rem; letter-spacing:.18em;
+    color:var(--accent); text-transform:uppercase; margin-bottom:14px;
+  }
+  h1{
+    font-family:"Frank Ruhl Libre",serif; font-weight:900; font-size:2.7rem;
+    line-height:1.1; margin:0 0 8px;
+  }
+  .sub{color:var(--muted); font-size:1.05rem; margin:0 0 36px}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:26px 28px; margin:0 0 22px; box-shadow:0 1px 0 rgba(0,0,0,.02);
+  }
+  .card h2{
+    font-family:"Frank Ruhl Libre",serif; font-weight:700; font-size:1.35rem;
+    margin:0 0 12px; display:flex; align-items:center; gap:10px;
+  }
+  .card h2 .dot{width:8px; height:8px; border-radius:50%; background:var(--accent)}
+  p{margin:0 0 14px}
+  p:last-child{margin-bottom:0}
+  .scroll{
+    border-inline-start:3px solid var(--accent); background:#fbf4ec;
+    padding:16px 20px; border-radius:0 10px 10px 0; color:#4a4038; font-size:1.02rem;
+  }
+  .gifts{list-style:none; padding:0; margin:0}
+  .gifts li{padding:14px 0; border-bottom:1px dashed var(--line)}
+  .gifts li:last-child{border-bottom:none}
+  .gifts b{color:var(--rune)}
+  .warn{
+    font-size:.9rem; color:var(--muted); background:#f3ece2;
+    border-radius:8px; padding:10px 14px; margin-top:8px;
+  }
+  code{
+    font-family:"JetBrains Mono",monospace; background:#f0e7db; color:#7a4a2c;
+    padding:1px 6px; border-radius:5px; font-size:.9em; direction:ltr; unicode-bidi:embed;
+  }
+  table{width:100%; border-collapse:collapse; margin-top:6px}
+  th,td{text-align:right; padding:11px 8px; border-bottom:1px solid var(--line)}
+  th{font-size:.78rem; letter-spacing:.05em; color:var(--muted); font-weight:500}
+  td.rune{font-family:"JetBrains Mono",monospace; color:var(--rune); direction:ltr; text-align:left; font-size:.98rem}
+  td.name{font-weight:500}
+  .foot{text-align:center; color:var(--muted); font-size:.9rem; margin-top:30px}
+  a.clue{
+    font-family:"JetBrains Mono",monospace; color:var(--accent);
+    direction:ltr; unicode-bidi:embed; word-break:break-all;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">משימת פתיחה · חוש טכני</div>
+  <h1>הכספת של הקוסם</h1>
+  <p class="sub">קובץ אחד. בלי סיומת, בלי רמז למה הוא. פִּתחו אותו - אם תוכלו.</p>
+
+  <div class="card">
+    <div class="scroll">
+      הגיע אלינו קובץ מוזר. אין לו סיומת, אין שום דבר שיגיד לנו מאיזה <em>סוג</em> הוא.
+      אנחנו חושדים שזו מלכודת של הקוסם - ולא הצלחנו לפתוח אותה. אמרו לנו שאתם
+      האנשים הנכונים לפנות אליהם. בהצלחה.
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>שתי המתנות שלכם</h2>
+    <ul class="gifts">
+      <li>
+        <b>העדשה</b> - הכלי <code>HxD</code> שמונח בתיקייה. הוא נותן לכם לראות את
+        הבייטים האמיתיים של כל קובץ, מתחת לשם שהוא מתיימר לשאת.
+        <div class="warn">בפעם הראשונה שתפעילו אותו, Windows עלול להתריע. לחצו
+          <code>More info</code> ואז <code>Run anyway</code>.</div>
+      </li>
+      <li>
+        <b>הגרימואר</b> - טבלת הרונות שלמטה. היא מפרשת מה אומרות האותיות הראשונות
+        של כל קובץ. שם, ורק שם, מתחבאת זהותו האמיתית.
+      </li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>המשימה</h2>
+    <p>
+      פִּתחו את הקובץ <code>mystery</code> דרך העדשה. קִראו את הרונות הראשונות שלו,
+      והתאימו אותן לגרימואר. כך תגלו מה הקובץ באמת - לא משנה מה השם שלו מנסה לספר לכם.
+    </p>
+    <p>
+      זכרו: הסיומת היא סיפור כיסוי. סוג הקובץ לא חי בשם - הוא חי בבייטים הראשונים.
+      מכאן, הדרך שלכם. הקוסם השאיר מאחוריו מנעול ולגלוג - ואם תהיו חכמים מספיק
+      להגיע אליה, מגילה עם השם שלכם עליה.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>הגרימואר · טבלת הרונות</h2>
+    <p style="color:var(--muted); font-size:.95rem">הבייטים הראשונים שכל קובץ חושף דרך העדשה:</p>
+    <table>
+      <tr><th>רונות (בייטים ראשונים)</th><th>הסוג האמיתי</th></tr>
+      <tr><td class="rune">50 4B</td><td class="name">ZIP - ארכיון חתום</td></tr>
+      <tr><td class="rune">89 50 4E 47</td><td class="name">PNG - תמונה</td></tr>
+      <tr><td class="rune">25 50 44 46</td><td class="name">PDF - מסמך</td></tr>
+      <tr><td class="rune">FF D8 FF</td><td class="name">JPG - תמונה</td></tr>
+      <tr><td class="rune">47 49 46 38</td><td class="name">GIF - תמונה</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>רמז לדרך</h2>
+    <p>רמז שאולי יעזור לכם בשלבים הבאים:</p>
+    <p><a class="clue" href="https://theasciicode.com.ar/" target="_blank" rel="noopener">https://theasciicode.com.ar/</a></p>
+  </div>
+
+  <div class="foot">- הכספת של הקוסם -</div>
+</div>
+</body>
+</html>

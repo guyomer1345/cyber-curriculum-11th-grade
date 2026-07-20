@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 4 </title>
+<style>
+
+  :root {
+    --ink: #1b2330;
+    --muted: #5a6577;
+    --cold: #2f4a6b;
+    --line: #e2e6ec;
+    --codebg: #eef1f6;
+    --quote: #f4f7fb;
+  }
+  body {
+    margin: 0;
+    background: #fbfcfe;
+    color: var(--ink);
+    font-family: "Segoe UI", "Assistant", Arial, sans-serif;
+    line-height: 1.85;
+    font-size: 18px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 28px 64px;
+  }
+  h1 {
+    color: var(--cold);
+    font-size: 1.7em;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 14px;
+    margin-bottom: 8px;
+  }
+  h2 {
+    color: var(--cold);
+    font-size: 1.25em;
+    margin-top: 36px;
+  }
+  p { margin: 14px 0; }
+  strong { color: var(--ink); }
+  ul { padding-inline-start: 22px; }
+  li { margin: 8px 0; }
+  /* The fix: every code term is isolated as its own left-to-right run,
+     so it never reorders the Hebrew sentence around it. */
+  code {
+    direction: ltr;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.88em;
+    color: #243;
+  }
+  blockquote {
+    margin: 22px 0;
+    padding: 12px 18px;
+    background: var(--quote);
+    border-inline-start: 4px solid var(--cold);
+    border-radius: 6px;
+    color: var(--muted);
+  }
+  blockquote p { margin: 4px 0; }
+  pre {
+    direction: ltr;
+    text-align: left;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 14px 16px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.82em;
+    line-height: 1.6;
+    color: #243;
+  }
+  pre code { background: none; padding: 0; font-size: 1em; }
+
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 4 </h1>
+
+<p>עד עכשיו רשימת הוירוסים הייתה נתונה לך. במציאות אף אחד לא נותן לך אותה – אתה
+צריך <strong>לשאול</strong>.</p>
+
+<p><code>VirusTotal</code> הוא שירות אמיתי שמריץ קובץ מול כ-70 מנועי אנטי-וירוס
+שונים, וכבר ראה מיליארדי קבצים. אתה לא שולח לו את הקובץ – אתה שולח רק את
+<strong>טביעת האצבע</strong> שלו, והוא מספר לך מה כל המנועים בעולם חושבים עליה.</p>
+
+<p>והפעם אתה לא רק מדווח. אתה <strong>מחליט</strong>. לכל קובץ שנכנס למחשב יש לך
+שלוש פעולות אפשריות:</p>
+
+<ul>
+  <li><code>ALLOW</code> – הקובץ נקי. תן לו לרוץ.</li>
+  <li><code>QUARANTINE</code> – חשוד. לא משמידים, אבל גם לא נותנים לרוץ – שמים בהסגר.</li>
+  <li><code>DELETE</code> – עוין בוודאות. להשמיד.</li>
+</ul>
+
+<p>התשובות שתקבל הן אמיתיות לגמרי. הן נלקחו מ-VirusTotal עצמו: המספרים, שמות
+המנועים ושמות הנוזקות הם בדיוק מה שהשירות החזיר.</p>
+
+<h2>איך נראית תשובה של VirusTotal</h2>
+
+<p>התשובה היא דוח <strong>ענק</strong> – מאות שורות: סוג הקובץ, שמות, תגיות, ותוצאה
+נפרדת מכל מנוע ומנוע. אבל כל מה שאתה צריך יושב במילון קטן אחד, שלוש רמות פנימה.
+כך זה נראה, מקוצר:</p>
+
+<pre><code>{
+  "data": {
+    "id": "ed01ebfbc9eb5bbea545af4d01bf5f10...",
+    "type": "file",
+    "attributes": {
+      "size": 3514368,
+      "type_description": "Win32 EXE",
+
+      "last_analysis_stats": {          &lt;-- everything you need is here
+        "malicious": 62,
+        "suspicious": 0,
+        "undetected": 5,
+        "harmless": 0,
+        "timeout": 0
+      },
+
+      "last_analysis_results": {
+        "Kaspersky": { "category": "malicious",
+                       "result": "Trojan-Ransom.Win32.Wanna.zbu" },
+        "Microsoft": { "category": "malicious",
+                       "result": "Ransom:Win32/WannaCrypt!pz" },
+        ... about seventy more engines ...
+      }
+    }
+  }
+}</code></pre>
+
+<p>מהדוח הזה, שני המספרים שמעניינים אותך הם <code>62</code> ו-<code>0</code>.</p>
+
+<h2>המשימה</h2>
+
+<p>בקובץ <code>virustotal.py</code> יש שלוש פונקציות:</p>
+
+<ul>
+  <li><code>parse_verdict</code> – צלול לתוך הדוח והחזר שני מספרים:
+      <code>(malicious, suspicious)</code>. עבור הדוח שלמעלה: <code>(62, 0)</code>.</li>
+  <li><code>decide</code> – הפוך את שני המספרים לפעולה אחת מתוך השלוש.</li>
+  <li><code>scan_stream</code> – הלולאה: כל עוד מגיעים קבצים, שאל, פרק, החלט, ובצע.
+      הפונקציה הזו לא מחזירה כלום – הפעולה על כל קובץ היא העבודה עצמה.</li>
+</ul>
+
+<p>חוקי ההחלטה:</p>
+
+<ul>
+  <li>אף מנוע לא סימן (<code>malicious == 0</code> וגם <code>suspicious == 0</code>) ←
+      <code>ALLOW</code></li>
+  <li>הרבה מנועים מסכימים (<code>malicious >= 5</code>) ← <code>DELETE</code></li>
+  <li>כל דבר באמצע ← <code>QUARANTINE</code></li>
+</ul>
+
+
+
+</main>
+</body>
+</html>

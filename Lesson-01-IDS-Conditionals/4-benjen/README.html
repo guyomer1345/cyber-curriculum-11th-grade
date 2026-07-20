@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חלק 4</title>
+<style>
+  :root {
+    --ink: #1b2330;
+    --muted: #5a6577;
+    --cold: #2f4a6b;
+    --line: #e2e6ec;
+    --codebg: #eef1f6;
+    --quote: #f4f7fb;
+  }
+  body {
+    margin: 0;
+    background: #fbfcfe;
+    color: var(--ink);
+    font-family: "Segoe UI", "Assistant", Arial, sans-serif;
+    line-height: 1.85;
+    font-size: 18px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 28px 64px;
+  }
+  h1 {
+    color: var(--cold);
+    font-size: 1.7em;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 14px;
+    margin-bottom: 8px;
+  }
+  h2 {
+    color: var(--cold);
+    font-size: 1.25em;
+    margin-top: 36px;
+  }
+  p { margin: 14px 0; }
+  strong { color: var(--ink); }
+  ol { padding-inline-start: 22px; }
+  li { margin: 8px 0; }
+  code {
+    direction: ltr;
+    unicode-bidi: isolate;
+    background: var(--codebg);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-family: "Consolas", "SFMono-Regular", monospace;
+    font-size: 0.88em;
+    color: #243;
+  }
+  blockquote {
+    margin: 22px 0;
+    padding: 12px 18px;
+    background: var(--quote);
+    border-inline-start: 4px solid var(--cold);
+    border-radius: 6px;
+    color: var(--muted);
+  }
+  blockquote p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>חלק 4</h1>
+
+
+<p>נהיית שומר טוב, ועכשיו צצה בעיה חדשה. למשמר יש <strong>סיירים משלו</strong>
+– אחים מושבעים שיוצאים אל מעבר לחומה ושבים קפואים, חבולים, ולפעמים באים אל
+השער שוב ושוב כי הם נמלטים ממשהו. לפי הסימנים שלמדת בחלק 3, אתה תצלצל עליהם
+אזעקה כל פעם מחדש – ואזעקת שווא על אחינו שלנו היא בושה למשמר.</p>
+
+<p>הפתרון: יש לך <strong>רשימת האחים המושבעים</strong> (<code>SWORN_BROTHERS</code>).
+על מי שנמצא בה אסור לצלצל אזעקה בכלל, גם אם הוא נראה מסוכן. אבל החוק הזה
+חייב להיבדק <strong>ראשון</strong> ולעצור את הבדיקה מיד, עוד לפני שאתה שוקל
+כל סימן אחר. בשביל זה אתה צריך כלי חדש: <code>return</code>.</p>
+
+<h2>מהי הפקודה <code>return</code>?</h2>
+
+<p>בכל החלקים עד עכשיו ראית בתחתית את השורה <code>return verdict</code> ולא
+נגעת בה. היא עשתה עבודה חשובה: פונקציה מבצעת חישוב ואז <strong>מחזירה
+תשובה</strong>, ו־<code>return</code> היא הדרך שבה היא מחזירה אותה.</p>
+
+<p>הדבר הכי חשוב להבין כאן: <strong>ברגע ש־<code>return</code> רץ, הפונקציה
+נגמרת.</strong> היא נעצרת באותו רגע, וכל שורה שמתחתיה כבר לא תרוץ. </p>
+
+<h2>משימה</h2>
+
+<p>בקובץ <code>benjen.py</code>, בתוך <code>inspect</code>, שפוט כל דמות לפי
+הסדר הזה. הפעם אתה כותב את שורות ה־<code>return</code> בעצמך. 
+
+<ol>
+  <li>אם הוא אחד מאחינו המושבעים → <code>return "PASS"</code>  ← עצור כאן, אל תתריע על אחינו</li>
+  <li>אם פניו ברשימת הפושטים → <code>return "CRITICAL"</code></li>
+  <li>אם הוא הטורד העקשן מחלק 3 (מעבר לחומה, שער שמור, יותר מדי פעמים) → <code>return "ALERT"</code></li>
+  <li>אחרת → <code>return "PASS"</code></li>
+</ol>
+
+
+
+<p>הקבועים <code>SWORN_BROTHERS</code>, <code>KNOWN_RAIDERS</code>,
+<code>GUARDED_GATES</code>, <code>TOO_MANY_KNOCKS</code> כבר מחכים לך בקובץ.</p>
+
+
+</main>
+</body>
+</html>
